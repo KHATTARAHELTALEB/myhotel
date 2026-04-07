@@ -1,0 +1,317 @@
+/* Variables globales */
+:root {
+    --primary-color: #C0A080;
+    --primary-dark: #A88B6B;
+    --primary-light: #D4BBA3;
+    --secondary-color: #243447;
+    --secondary-dark: #1b2a38;
+    --text-color: #2C3E50;
+    --sidebar-width: 240px;
+    --success-color: #2ECC71;
+    --warning-color: #F1C40F;
+    --danger-color: #E74C3C;
+    --info-color: #3498DB;
+    --light-gray: #f8f9fa;
+    --dark-gray: #343a40;
+    --border-radius: 0.5rem;
+    --box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #F8F9FA;
+    color: var(--text-color);
+}
+
+/* Main Container */
+.main-container {
+    display: flex;
+    width: 100%;
+    max-width: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Sidebar Styling */
+.sidebar {
+    background: linear-gradient(135deg, var(--secondary-color) 0%, var(--secondary-dark) 100%);
+    color: white;
+    width: var(--sidebar-width);
+    height: 100vh;
+    padding: 1.5rem 0;
+    position: fixed;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+}
+
+.sidebar .profile {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding: 0 1.5rem;
+}
+
+.sidebar .profile img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+    border: 3px solid var(--primary-color);
+    padding: 3px;
+}
+
+.sidebar .profile h6 {
+    color: rgba(255,255,255,0.9);
+    margin: 0;
+    font-weight: 500;
+}
+
+.sidebar .profile p {
+    color: var(--primary-color);
+    font-size: 0.875rem;
+    margin: 0;
+}
+
+.sidebar nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar nav ul li a {
+    display: flex;
+    align-items: center;
+    color: rgba(255,255,255,0.8);
+    text-decoration: none;
+    padding: 0.875rem 1.5rem;
+    transition: all 0.3s ease;
+    border-left: 3px solid transparent;
+}
+
+.sidebar nav ul li a i {
+    font-size: 1.25rem;
+    margin-right: 1rem;
+    color: var(--primary-color);
+    transition: all 0.3s ease;
+}
+
+.sidebar nav ul li a span {
+    font-size: 0.9375rem;
+}
+
+.sidebar nav ul li:hover a,
+.sidebar nav ul li.active a {
+    background-color: var(--secondary-dark);
+    color: white;
+    border-left: 3px solid var(--primary-color);
+}
+
+.sidebar nav ul li:hover a i,
+.sidebar nav ul li.active a i {
+    color: var(--primary-light);
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    padding: 2rem;
+    margin-left: var(--sidebar-width);
+    min-height: 100vh;
+}
+
+/* Cards Styling */
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card-header {
+    background-color: white;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    padding: 1rem 1.5rem;
+}
+
+.card-title {
+    color: var(--text-color);
+    font-weight: 600;
+    margin: 0;
+}
+
+/* Buttons Styling */
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-dark);
+    border-color: var(--primary-dark);
+}
+
+/* Table Styling */
+.table {
+    margin-bottom: 0;
+}
+
+.table thead th {
+    background-color: #f8f9fa;
+    border-bottom: 2px solid var(--primary-color);
+    color: var(--text-color);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.8125rem;
+    letter-spacing: 0.5px;
+}
+
+.table tbody tr:hover {
+    background-color: rgba(192, 160, 128, 0.05);
+}
+
+/* Badges */
+.badge {
+    padding: 0.5em 0.75em;
+    font-weight: 500;
+}
+
+/* Forms */
+.form-control, .form-select {
+    border-radius: 7px;
+    border: 1px solid #e0e0e0;
+    padding: 0.625rem 1rem;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(192, 160, 128, 0.25);
+}
+
+/* Modal Styling */
+.modal-content {
+    border: none;
+    border-radius: 10px;
+}
+
+.modal-header {
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    background-color: #f8f9fa;
+    border-radius: 10px 10px 0 0;
+}
+
+.modal-footer {
+    border-top: 1px solid rgba(0,0,0,0.05);
+    background-color: #f8f9fa;
+    border-radius: 0 0 10px 10px;
+}
+
+/* Statistics Cards */
+.card.bg-primary {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%) !important;
+}
+
+.card.bg-success {
+    background: linear-gradient(135deg, #2ECC71 0%, #27AE60 100%) !important;
+}
+
+.card.bg-warning {
+    background: linear-gradient(135deg, #F1C40F 0%, #F39C12 100%) !important;
+}
+
+.card.bg-info {
+    background: linear-gradient(135deg, #3498DB 0%, #2980B9 100%) !important;
+}
+
+/* Logo Styling */
+.sidebar-logo {
+    text-align: center;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.sidebar-logo img {
+    height: 50px;
+    margin-bottom: 0.5rem;
+}
+
+.sidebar-logo h4 {
+    color: var(--primary-color);
+    font-size: 1.25rem;
+    margin: 0;
+    font-weight: 600;
+}
+
+/* Styles spécifiques pour les cartes de chambres et services */
+.services-list, .room-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+    padding: 1rem;
+}
+
+.service-card, .room-card {
+    background: white;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--box-shadow);
+}
+
+.service-card img, .room-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.service-card .content, .room-card .content {
+    padding: 1.5rem;
+}
+
+/* Styles pour les badges de statut */
+.status-badge {
+    padding: 0.5rem 1rem;
+    border-radius: 2rem;
+    font-weight: 500;
+    color: white;
+}
+
+/* Styles pour les statistiques */
+.stats-card {
+    background: white;
+    border-radius: var(--border-radius);
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+.stats-card canvas {
+    margin-top: 1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 0;
+        padding: 0;
+        overflow: hidden;
+    }
+
+    .main-content {
+        margin-left: 0;
+    }
+
+    .services-list, .room-list {
+        grid-template-columns: 1fr;
+    }
+    
+    .table-responsive {
+        border-radius: var(--border-radius);
+    }
+} 

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <!-- Hotel Building -->
+    <rect x="40" y="40" width="120" height="140" rx="5" fill="#C0A080" />
+    
+    <!-- Windows -->
+    <rect x="60" y="60" width="20" height="20" fill="#4A90E2" />
+    <rect x="90" y="60" width="20" height="20" fill="#4A90E2" />
+    <rect x="120" y="60" width="20" height="20" fill="#4A90E2" />
+    
+    <rect x="60" y="90" width="20" height="20" fill="#4A90E2" />
+    <rect x="90" y="90" width="20" height="20" fill="#4A90E2" />
+    <rect x="120" y="90" width="20" height="20" fill="#4A90E2" />
+    
+    <rect x="60" y="120" width="20" height="20" fill="#4A90E2" />
+    <rect x="90" y="120" width="20" height="20" fill="#4A90E2" />
+    <rect x="120" y="120" width="20" height="20" fill="#4A90E2" />
+    
+    <!-- Entrance -->
+    <rect x="85" y="150" width="30" height="30" rx="2" fill="#8B4513" />
+    
+    <!-- Star -->
+    <path d="M100 20l-8.5 17.2-19 2.8 13.7 13.4-3.2 18.9 17-8.9 17 8.9-3.2-18.9 13.7-13.4-19-2.8z" fill="#FFD700" />
+    
+    <!-- Text -->
+    <text x="100" y="190" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">MyHotelApp</text>
+</svg> 
